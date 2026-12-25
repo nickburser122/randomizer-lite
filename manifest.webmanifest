@@ -1,0 +1,10 @@
+{
+  "name": "Randomizer",
+  "short_name": "Randomizer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1ede6",
+  "theme_color": "#f1ede6",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
